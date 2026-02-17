@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/static-website-hosting/static/css/main.2668986f.css",
+    "main.js": "/static-website-hosting/static/js/main.1b368800.js",
+    "index.html": "/static-website-hosting/index.html",
+    "main.2668986f.css.map": "/static-website-hosting/static/css/main.2668986f.css.map",
+    "main.1b368800.js.map": "/static-website-hosting/static/js/main.1b368800.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2668986f.css",
+    "static/js/main.1b368800.js"
+  ]
+}
